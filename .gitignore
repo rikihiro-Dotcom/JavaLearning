@@ -28,3 +28,15 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Java ###
+*.class
+*.jar
+*.log
+
+### Maven ###
+target/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
